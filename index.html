@@ -114,30 +114,30 @@ input,select{width:100%;height:2.875rem;padding:0 .875rem;background:var(--papel
 main{padding:1.125rem}
 .inicio{max-width:77.5rem;margin:0 auto;padding:clamp(4px,2vw,1.625rem)}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.cabecera{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:11.5rem;padding:1.5rem 2.5rem 1.5rem 3rem;color:#fff;border-radius:6rem 1.75rem;overflow:hidden}
+.cabecera{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:7.25rem;padding:.75rem 2rem .75rem 2.5rem;color:#fff;border-radius:3.75rem 1.25rem;overflow:hidden}
 .onda{position:absolute;inset:0;width:100%;height:100%}
 .m1{fill:var(--campo)}
 .m2{fill:#c52037}
 .hola,.hoy{position:relative;display:flex;align-items:center}
-.hola{gap:1.5rem;width:56%}
-.hola svg{width:6rem;height:auto}
-.cabecera h1{font-size:clamp(1.75rem,3.3vw,2.75rem);line-height:1.08;font-weight:600;letter-spacing:-.02em}
-#frase{display:block;margin:.625rem 0 0;padding:0;border:0;background:none;color:inherit;text-align:left;font-size:1.0625rem;line-height:1.35;text-wrap:pretty}
+.hola{gap:1.25rem;width:59%}
+.hola svg{width:4.5rem;height:auto}
+.cabecera h1{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.08;font-weight:600;letter-spacing:-.02em}
+#frase{display:block;margin:.25rem 0 0;padding:0;border:0;background:none;color:inherit;text-align:left;font-size:1rem;line-height:1.3;text-wrap:pretty}
 #frase:focus-visible{outline-color:#fff}
-#frase small{margin-top:.25rem;color:inherit;font-size:.9375rem;opacity:.92}
-.hoy{gap:.875rem;width:27%;font-size:clamp(14px,1.6vw,1.375rem);line-height:1.2}
-.hoy b{font-size:clamp(52px,7vw,6rem);line-height:.9;font-weight:600;letter-spacing:-.04em}
-.semana{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;margin:1rem 0 1.5rem;padding:.75rem 1.5rem 1rem;background:var(--papel);border-radius:1.25rem}
+#frase small{margin-top:.125rem;color:inherit;font-size:.875rem;opacity:.92}
+.hoy{gap:.75rem;width:27%;font-size:clamp(14px,1.4vw,1.125rem);line-height:1.2}
+.hoy b{font-size:clamp(46px,5vw,4rem);line-height:.9;font-weight:600;letter-spacing:-.04em}
+.semana{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;margin:.875rem 0 1.25rem;padding:.375rem 1.5rem .625rem;background:var(--papel);border-radius:1.25rem}
 .semana h2,.grupo h2{font-size:1.125rem;font-weight:600}
 .semana>a{color:var(--fuerte);font-weight:600;min-height:2.75rem;display:flex;align-items:center}
 .trazo{grid-column:1/-1}
-.trazo svg{width:100%;height:5.5rem}
+.trazo svg{width:100%;height:3.5rem;margin-top:-.5rem}
 .trazo path{fill:none;stroke:var(--azul);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
 .trazo .antes{stroke:var(--borde)}
 .trazo .ahora{stroke:var(--rotulo);stroke-width:4}
 .trazo ol{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 .trazo li{position:relative;display:grid;justify-items:center;font-size:.9375rem;color:var(--gris)}
-.trazo b{font-size:1.3125rem;color:var(--tinta);line-height:1.2}
+.trazo b{font-size:1.1875rem;color:var(--tinta);line-height:1.2}
 .trazo [aria-current]{color:var(--tinta);font-weight:600}
 .trazo [aria-current] b{color:var(--rotulo)}
 .grupo{margin-top:1.25rem}
@@ -201,10 +201,10 @@ dialog h2{font-size:1.375rem}
   .cuenta-zona{gap:0}
   .buscador{flex:1;width:auto}
   main{padding:.75rem .75rem calc(5.25rem + env(safe-area-inset-bottom,0px))}
-  .cabecera{min-height:9.5rem;padding:1.25rem 1.5rem 1.25rem 2rem;border-radius:4.5rem 1.5rem}
+  .cabecera{min-height:6.75rem;padding:.75rem 1.25rem .75rem 1.75rem}
   .hola{gap:1rem}
-  .hola svg{width:4.25rem}
-  .semana{padding:.5rem 1rem .75rem;margin:.75rem 0 1rem}
+  .hola svg{width:3.5rem}
+  .semana{padding:.25rem 1rem .5rem;margin:.75rem 0 1rem}
   #mensaje{bottom:calc(8.75rem + env(safe-area-inset-bottom,0px))}
   .panel{min-height:calc(100dvh - 10rem)}
   .panel>header,.aviso,.resumen,.registros li,.previsto{padding-inline:1rem}
@@ -228,20 +228,20 @@ dialog h2{font-size:1.375rem}
 }
 @media(max-width:600px){
   .grupo{margin-top:1rem}
-  .trazo svg{height:4.5rem}
+  .trazo svg{height:3.25rem}
   .grupo ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(9.4rem,40%)),1fr))}
   .grupo a{gap:.625rem;padding:0 .625rem;font-size:1rem;border-radius:1.625rem .5rem}
   .grupo i{width:2.75rem;height:2.75rem;border-radius:1.125rem .375rem}
   .grupo i .ico{width:1.5rem;height:1.5rem}
   .grupo a>.ico{display:none}
-  .cabecera{gap:.75rem;padding:1.125rem .875rem 1.125rem 1.5rem;border-radius:3.5rem 1.25rem}
-  .hola{display:block;width:58%}
+  .cabecera{gap:.75rem;padding:.75rem .75rem .75rem 1.375rem;border-radius:2.5rem 1rem}
+  .hola{display:block;width:61%}
   .hola svg{display:none}
-  .cabecera h1{font-size:1.5rem}
-  #frase{font-size:.9375rem;margin-top:.5rem}
-  #frase small{font-size:.875rem}
-  .hoy{display:block;width:29%;font-size:min(1rem,4vw)}
-  .hoy b{display:block;font-size:3.25rem;margin-bottom:.375rem}
+  .cabecera h1{font-size:1.25rem}
+  #frase{font-size:.875rem;margin-top:.25rem}
+  #frase small{font-size:.8125rem}
+  .hoy{display:block;width:27%;font-size:min(.9375rem,3.8vw)}
+  .hoy b{display:block;font-size:2.5rem;margin-bottom:.25rem}
   .cuenta-zona .redondo{width:2.5rem}
   .buscador input{padding:0 .75rem}
 }
